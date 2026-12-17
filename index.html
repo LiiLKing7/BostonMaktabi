@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boston School — Andijondagi xususiy maktab</title>
+  <meta name="description" content="Andijondagi Boston xususiy maktabi. 1–5-sinflar uchun chuqurlashtirilgan matematika va ingliz tili, Prezident maktabiga tayyorlov, sport va grant imtihonlari.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    if (!location.hash && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      document.documentElement.classList.add('opening');
+      setTimeout(() => document.documentElement.classList.remove('opening'), 3500);
+    }
+  </script>
+  <script defer src="assets/gsap.min.js"></script>
+  <script defer src="assets/ScrollTrigger.min.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body id="bosh">
+<div class="welcome" aria-hidden="true">
+  <div class="cover cover-left"></div><div class="cover cover-right"></div>
+  <div class="scene">
+    <svg class="orbit" viewBox="0 0 1000 560" fill="none">
+      <g stroke="#84baff" stroke-width="5" stroke-linecap="round">
+        <path d="M-320 390C-151 355 12 196 107 270C185 329 99 390 48 344C-32 272 105 182 235 194"/>
+        <path d="M1305 104C1096 193 1008 420 891 339C832 298 892 236 937 283C993 345 932 406 874 421"/>
+      </g>
+      <g stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M254 227l40 18m-6-69 29 32m20-63 12 41M746 227l-40 18m6-69-29 32m-20-63-12 41"/>
+      </g>
+      <g fill="#c2f32d">
+        <path d="m186 94 10 24 26 4-20 17 5 26-22-13-23 13 5-26-20-17 27-4Z"/>
+        <path d="m793 270 14 21 25-3-15 22 10 23-24-6-19 16-1-26-21-12 24-8Z"/>
+        <circle cx="296" cy="304" r="9"/><circle cx="774" cy="160" r="9"/>
+      </g>
+      <g stroke="white" fill="none" stroke-width="7" stroke-linecap="round">
+        <path d="m124 432 11 31m-21-10 31-11M857 132l33 9m-21 12 9-33"/>
+        <circle cx="153" cy="350" r="12"/><circle cx="670" cy="70" r="10"/>
+      </g>
+    </svg>
+    <div class="reader">
+      <img src="assets/mascot.svg" alt="" width="200" height="204">
+      <svg class="story-book" viewBox="0 0 254 144" fill="#172741">
+        <path fill="white" d="M10 24V12Q10 4 19 4Q79 1 127 27Q175 1 235 4Q244 4 244 12V24L127 61Z"/>
+        <path fill="#c2f32d" d="M0 28Q0 15 14 15C53 15 96 23 121 34Q127 37 133 34C158 23 201 15 240 15Q254 15 254 28V108Q254 120 241 121Q180 124 135 141Q127 144 119 141Q74 124 13 121Q0 120 0 108Z"/>
+        <ellipse cx="88" cy="71" rx="6" ry="11"/><ellipse cx="166" cy="71" rx="6" ry="11"/>
+        <path d="M109 93Q127 113 145 93" fill="none" stroke="#172741" stroke-width="6.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="school-name"><span>Boston</span> <b>School</b></div>
+  </div>
+</div>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M7.5 3H4a2 2 0 0 0-2 2.3C3 14 10 21 18.7 22a2 2 0 0 0 2.3-2v-3.5a1.5 1.5 0 0 0-1.3-1.5l-4-1-2 2a16 16 0 0 1-5.8-5.8l2-2-1-4A1.5 1.5 0 0 0 7.5 3Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+  <symbol id="plane" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M21.8 4.3c.4-1.6-.6-2.2-2-1.6L2 9.7c-1.3.5-1.3 1.3-.2 1.7l4.5 1.4 10.8-6.7c.5-.3.8 0 .5.3l-8.8 8 6.9 5.2c1.5 1 2.2.6 2.6-.8Z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20.5 10c0 6-8.5 12-8.5 12S3.5 16 3.5 10a8.5 8.5 0 0 1 17 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12H20M12 4V20"/></symbol>
+</svg>
+<header class="shell">
+  <a href="#bosh" class="brand" aria-label="Boston School bosh sahifasi"><img src="assets/mark.svg" width="52" height="44" alt=""><span>Boston <b>School</b></span></a>
+  <nav aria-label="Asosiy menyu" id="menu">
+    <a href="#haqida">Maktab haqida</a>
+    <a href="#talim">Yo‘nalishlar</a>
+    <a href="#hayot">Maktab hayoti</a>
+    <a href="qabul.html">Qabul</a>
+    <a href="#aloqa">Aloqa</a>
+  </nav>
+  <a class="call blue" href="tel:+998772015577" aria-label="Qabulxonaga qo‘ng‘iroq qilish"><svg aria-hidden="true" class="icon"><use href="#phone"/></svg><span>+998 77 201 55 77</span></a>
+  <button class="menu-toggle" aria-label="Menyu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<main>
+  <section class="shell hero" id="haqida">
+    <div class="intro">
+      <h1><span>Boston xususiy</span><span>maktabi <svg class="doodle" viewBox="0 0 190 88" aria-hidden="true">
+        <path class="trail" d="M4 56C30 78 78 81 83 55C88 28 49 39 65 59Q90 86 139 36" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3" stroke-dasharray="6 9"/>
+        <path d="M118 25 185 3 163 65 147 43 134 53 136 34Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="3"/>
+        <path fill="white" d="m135 33 43-24-37 30-6 12Z"/>
+      </svg></span></h1>
+      <p>Matematika va ingliz tilini chuqur o‘rganing, Prezident maktabiga tayyorlaning.</p>
+      <a class="cta" href="qabul.html"><span>Qabulga yozilish</span><i><svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></i></a>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 720 670" class="ribbon" aria-hidden="true"><path d="M48 233 C155 115 396 -24 407 60 C419 154 17 444 60 500 C94 545 476 168 550 211 C621 251 270 567 336 602 C398 635 727 424 838 371" fill="none" stroke="currentColor" stroke-width="102"/></svg>
+      <div class="portrait"><img src="assets/bolalar.webp" alt="Kitob ko‘targan ikki maktab o‘quvchisi, illyustrativ surat" fetchpriority="high"></div>
+      <div class="note"><svg aria-hidden="true" class="icon"><use href="#pin"/></svg><span>Andijon shahri<small>1–5-sinflar</small></span></div>
+      <img class="mascot" src="assets/mascot.svg" width="200" height="204" alt="">
+    </div>
+  </section>
+  <section class="shell subjects" id="talim">
+    <h2 data-reveal>Ta’lim<br>yo‘nalishlari</h2>
+    <div class="cards">
+      <button class="subject" data-reveal aria-haspopup="dialog">
+        <img class="clip" src="assets/clip.svg" alt="">
+        <span>Matematika</span><img class="object" src="assets/abacus.png" alt="">
+        <i><svg aria-hidden="true" class="icon"><use href="#plus"/></svg></i>
+        <template>Matematika darslarida bolalar hisoblash bilan birga mantiqiy masalalar yechishni ham o‘rganadi. Maktabda o‘quvchilar o‘z bilimlarini olimpiadalarda sinab ko‘rishi mumkin.</template>
+      </button>
+      <button class="subject" data-reveal aria-haspopup="dialog">
+        <img class="clip" src="assets/clip.svg" alt="">
+        <span>Xorijiy tillar</span><img class="object" src="assets/books.png" alt="">
+        <i><svg aria-hidden="true" class="icon"><use href="#plus"/></svg></i>
+        <template>Maktabda ingliz tili chuqurlashtirib o‘qitiladi. Koreys tili mashg‘ulotlari ham bor. Farzandingizning sinfi uchun dars jadvalini qabulxonadan bilib olishingiz mumkin.</template>
+      </button>
+      <button class="subject" data-reveal aria-haspopup="dialog">
+        <img class="clip" src="assets/clip.svg" alt="">
+        <span>Prezident maktabiga tayyorlov</span><img class="object" src="assets/cap.png" alt="">
+        <i><svg aria-hidden="true" class="icon"><use href="#plus"/></svg></i>
+        <template>Maxsus sinflarda o‘quvchilar Prezident maktabining kirish imtihonlariga tayyorlanadi. Mashg‘ulotlarda matematika, mantiqiy fikrlash va ingliz tiliga alohida vaqt ajratiladi.</template>
+      </button>
+      <button class="subject" data-reveal aria-haspopup="dialog">
+        <img class="clip" src="assets/clip.svg" alt="">
+        <span>Sport to‘garaklari</span><img class="object" src="assets/trophy.png" alt="">
+        <i><svg aria-hidden="true" class="icon"><use href="#plus"/></svg></i>
+        <template>Darsdan keyin o‘quvchilar karate va gimnastika bilan shug‘ullanishadi. Maktabda gimnastika bo‘yicha bellashuvlar va shashka musobaqalari ham o‘tkaziladi.</template>
+      </button>
+    </div>
+  </section>
+  <section class="shell section life" id="hayot">
+    <div class="section-top" data-reveal><h2>Maktab hayoti</h2>
+      <a class="channel" href="https://t.me/boston_maktabi"><svg aria-hidden="true" class="icon"><use href="#plane"/></svg> Telegram kanali</a>
+    </div>
+    <div class="stories">
+      <article data-reveal>
+        <div class="snap"><img src="assets/olimpiada.webp" alt="Olimpiada topshiriqlarini bajarayotgan o‘quvchilar" loading="lazy"><span>Olimpiada</span></div>
+        <h3>Boston School olimpiadasi</h3>
+        <p>300 dan ortiq o‘quvchi Andijonda o‘tkazilgan olimpiadada o‘z bilimini sinab ko‘rdi.</p>
+        <a href="https://t.me/boston_maktabi/27" aria-label="Boston School olimpiadasi fotolavhalari">Fotolavhalar <svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></a>
+      </article>
+      <article data-reveal>
+        <div class="snap"><img src="assets/marosim.webp" alt="Ustoz o‘quvchiga kubok topshirmoqda" loading="lazy"><span>Tadbir</span></div>
+        <h3>Maktabning ochilish marosimi</h3>
+        <p>18-avgust kuni maktabning ochilish marosimida olimpiada g‘oliblariga diplom va sovg‘alar topshirildi.</p>
+        <a href="https://t.me/boston_maktabi/65" aria-label="Maktabning ochilish marosimi fotolavhalari">Fotolavhalar <svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></a>
+      </article>
+      <article data-reveal>
+        <div class="snap"><img src="assets/shashka.webp" alt="Shashka o‘ynayotgan ikki o‘quvchi" loading="lazy"><span>Musobaqa</span></div>
+        <h3>Shashka musobaqasi</h3>
+        <p>Maktab bosqichida g‘olib bo‘lgan yosh shashkachilar taqdirlandi.</p>
+        <a href="https://t.me/boston_maktabi/196" aria-label="Shashka musobaqasi fotolavhalari">Fotolavhalar <svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></a>
+      </article>
+    </div>
+    <p class="gallery-note" data-reveal>Rasmlar sun’iy intellekt yordamida yaratilgan. Tadbirlarning asl suratlari «Fotolavhalar» havolalarida.</p>
+  </section>
+  <section class="shell section admission" id="qabul">
+    <div class="ad-info">
+      <h2 data-reveal>Qabul haqida</h2>
+      <p data-reveal>Farzandingiz uchun bo‘sh o‘rinlar va qabul shartlarini aniqlang.</p>
+      <div data-reveal><a class="cta" href="qabul.html"><span>Qabulga yozilish</span><i><svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></i></a></div>
+    </div>
+    <div class="questions">
+      <details data-reveal><summary>Qaysi sinflarga qabul qilinadi?<i><svg aria-hidden="true" class="icon"><use href="#plus"/></svg></i></summary><div><p>Maktab 1–5-sinf o‘quvchilarini qabul qiladi. 1-, 2- va 5-sinflar uchun suhbat, 3- va 4-sinflar uchun imtihon o‘tkaziladi. Bo‘sh o‘rinlar va navbatdagi qabul sanasini <a href="https://t.me/boston_maktabi_admin">qabulxonadan so‘rang</a>.</p></div></details>
+      <details data-reveal><summary>Grant asosida o‘qish mumkinmi?<i><svg aria-hidden="true" class="icon"><use href="#plus"/></svg></i></summary><div><p>Ha. Maktab 2–5-sinf o‘quvchilari uchun grant imtihonlari o‘tkazadi. Navbatdagi imtihon sanasi, fanlar va grant shartlari <a href="https://t.me/boston_maktabi">Telegram kanalida</a> e’lon qilinadi.</p></div></details>
+      <details data-reveal><summary>Yotoqxona va ovqatlanish bormi?<i><svg aria-hidden="true" class="icon"><use href="#plus"/></svg></i></summary><div><p>Maktabda yotoqxona va kuniga besh mahal ovqatlanish imkoniyati bor. Yotoqxonadagi bo‘sh joylar haqida qabulxonadan ma’lumot olishingiz mumkin.</p></div></details>
+      <details data-reveal><summary>O‘qish narxini qanday bilsam bo‘ladi?<i><svg aria-hidden="true" class="icon"><use href="#plus"/></svg></i></summary><div><p>Farzandingiz qaysi sinfga borishini ko‘rsatib, <a href="https://t.me/boston_maktabi_admin">Telegram orqali yozing</a> yoki <a href="tel:+998772015577">+998 77 201 55 77</a> raqamiga qo‘ng‘iroq qiling. Qabulxona amaldagi narxlar va to‘lov tartibini tushuntiradi.</p></div></details>
+    </div>
+  </section>
+</main>
+<footer class="shell section" id="aloqa">
+  <div data-reveal><h2>Bog‘lanish</h2><a class="number" href="tel:+998772015577">+998 77 201 55 77</a>
+    <a class="telegram" href="https://t.me/boston_maktabi_admin"><svg aria-hidden="true" class="icon"><use href="#plane"/></svg> Qabulxonaga yozish</a>
+  </div>
+  <div class="address" data-reveal>
+    <h3>Andijon shahri, Mustaqillik ko‘chasi, 33-B uy</h3>
+    <p>Qo‘shariq dahasi, Bobur Arena ro‘parasida</p>
+    <a class="map" href="https://maps.google.com/maps?q=40.814947330763,72.331012520725&amp;z=16"><svg aria-hidden="true" class="icon"><use href="#pin"/></svg> Xaritada ochish</a>
+  </div>
+</footer>
+<div class="shell bottom" data-reveal><a href="#bosh" class="brand" aria-label="Boston School bosh sahifasi"><img src="assets/mark.svg" width="52" height="44" alt=""><span>Boston <b>School</b></span></a><a href="#bosh">Sahifa boshiga <svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></a></div>
+<dialog id="info" aria-labelledby="info-title">
+  <button class="close" aria-label="Yopish"><svg aria-hidden="true" class="icon"><use href="#plus"/></svg></button>
+  <img alt=""><h2 id="info-title"></h2><p></p>
+  <a class="cta" href="qabul.html"><span>Qabulga yozilish</span><i><svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></i></a>
+</dialog>
+</body>
+</html>

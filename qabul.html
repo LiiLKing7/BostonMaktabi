@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qabul — Boston School</title>
+  <meta name="description" content="Boston School maktabining 1–5-sinflariga qabul. Arizani to‘ldirib, qabulxonaga Telegram orqali yuboring.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/gsap.min.js"></script>
+  <script defer src="assets/ScrollTrigger.min.js"></script>
+  <script defer src="main.js"></script>
+  <script defer src="qabul.js"></script>
+</head>
+<body id="bosh" class="apply-page">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M7.5 3H4a2 2 0 0 0-2 2.3C3 14 10 21 18.7 22a2 2 0 0 0 2.3-2v-3.5a1.5 1.5 0 0 0-1.3-1.5l-4-1-2 2a16 16 0 0 1-5.8-5.8l2-2-1-4A1.5 1.5 0 0 0 7.5 3Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+  <symbol id="plane" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M21.8 4.3c.4-1.6-.6-2.2-2-1.6L2 9.7c-1.3.5-1.3 1.3-.2 1.7l4.5 1.4 10.8-6.7c.5-.3.8 0 .5.3l-8.8 8 6.9 5.2c1.5 1 2.2.6 2.6-.8Z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20.5 10c0 6-8.5 12-8.5 12S3.5 16 3.5 10a8.5 8.5 0 0 1 17 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12H20M12 4V20"/></symbol>
+</svg>
+<header class="shell">
+  <a href="index.html#bosh" class="brand" aria-label="Boston School bosh sahifasi"><img src="assets/mark.svg" width="52" height="44" alt=""><span>Boston <b>School</b></span></a>
+  <nav aria-label="Asosiy menyu" id="menu">
+    <a href="index.html#haqida">Maktab haqida</a>
+    <a href="index.html#talim">Yo‘nalishlar</a>
+    <a href="index.html#hayot">Maktab hayoti</a>
+    <a href="qabul.html" aria-current="page">Qabul</a>
+    <a href="#aloqa">Aloqa</a>
+  </nav>
+  <a class="call blue" href="tel:+998772015577" aria-label="Qabulxonaga qo‘ng‘iroq qilish"><svg aria-hidden="true" class="icon"><use href="#phone"/></svg><span>+998 77 201 55 77</span></a>
+  <button class="menu-toggle" aria-label="Menyu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<main class="shell registration">
+  <section class="invite">
+    <h1>Maktabga <span>qabul</span></h1>
+    <p>Farzandingiz uchun sinfni tanlang va aloqa ma’lumotlaringizni qoldiring.</p>
+    <div class="admission-photo">
+      <svg aria-hidden="true" viewBox="0 0 590 370" fill="none"><path d="M-48 140C42 21 247 -19 235 54S-47 266 31 313C95 350 401 -8 464 64S245 315 353 335Q453 350 586 205" stroke="currentColor" stroke-width="58"/></svg>
+      <div><img src="assets/qabul.webp" alt="Sinfdagi o‘quvchilar, illyustrativ surat" width="1080" height="720"></div>
+      <img class="helper" src="assets/mascot.svg" alt="">
+    </div>
+  </section>
+  <section class="paper" aria-label="Qabul arizasi">
+    <img class="pin-clip" src="assets/clip.svg" width="60" height="85" alt="">
+    <form id="ariza" method="post" novalidate>
+      <h2>Qabul arizasi</h2>
+      <div class="field">
+        <label for="parent">Ota-onaning ism va familiyasi</label>
+        <input id="parent" name="parent" autocomplete="name" placeholder="Ism va familiyangiz" maxlength="85" required aria-describedby="parent-error">
+        <p class="error" id="parent-error" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="phone-input">Telefon raqami</label>
+        <div class="phone-box"><span>+998</span><input type="tel" id="phone-input" name="phone" autocomplete="tel-national" inputmode="numeric" placeholder="90 123 45 67" required maxlength="24" aria-label="Telefon raqami, O‘zbekiston, +998" aria-describedby="phone-error"></div>
+        <p class="error" id="phone-error" aria-live="polite"></p>
+      </div>
+      <fieldset class="field">
+        <legend>Farzandingiz qaysi sinfga boradi?</legend>
+        <div class="choices">
+          <label><input type="radio" name="grade" value="1" required aria-describedby="grade-error"><span>1<small>-sinf</small></span></label>
+          <label><input type="radio" name="grade" value="2" required aria-describedby="grade-error"><span>2<small>-sinf</small></span></label>
+          <label><input type="radio" name="grade" value="3" required aria-describedby="grade-error"><span>3<small>-sinf</small></span></label>
+          <label><input type="radio" name="grade" value="4" required aria-describedby="grade-error"><span>4<small>-sinf</small></span></label>
+          <label><input type="radio" name="grade" value="5" required aria-describedby="grade-error"><span>5<small>-sinf</small></span></label>
+        </div>
+        <p class="error" id="grade-error" aria-live="polite"></p>
+        <p id="grade-note" aria-live="polite"></p>
+      </fieldset>
+      <div class="field">
+        <label for="comment">Savolingiz <small>(ixtiyoriy)</small></label>
+        <textarea id="comment" name="comment" placeholder="Masalan, darslar soat nechada boshlanadi?" rows="2" maxlength="240"></textarea>
+      </div>
+      <button class="submit" type="submit">Arizani tekshirish <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <p class="form-note">Keyingi bosqichda arizani Telegram orqali qabulxonaga yuborasiz.</p>
+    </form>
+    <div class="review" hidden>
+      <h2 tabindex="-1">Arizani tekshiring</h2>
+      <p>Ma’lumotlar to‘g‘ri bo‘lsa, Telegramni oching va xabarni <strong>@boston_maktabi_admin</strong> manziliga yuboring.</p>
+      <div class="draft"><p id="draft" dir="auto"></p>
+        <button type="button" id="copy" aria-live="polite">Matnni nusxalash</button>
+      </div>
+      <a id="send" class="submit" href="https://t.me/boston_maktabi_admin" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#plane"/></svg> Telegramda davom etish</a>
+      <button class="edit" type="button">Tahrirlash</button>
+      <p class="form-note">Xabarni Telegramda yuborganingizdan keyin qabulxona arizangizni oladi.</p>
+    </div>
+    <noscript>Formadan foydalanish uchun JavaScript’ni yoqing yoki <a href="https://t.me/boston_maktabi_admin">qabulxonaga yozing</a>.</noscript>
+  </section>
+</main>
+<footer class="shell section" id="aloqa">
+  <div data-reveal><h2>Bog‘lanish</h2><a class="number" href="tel:+998772015577">+998 77 201 55 77</a>
+    <a class="telegram" href="https://t.me/boston_maktabi_admin"><svg aria-hidden="true" class="icon"><use href="#plane"/></svg> Qabulxonaga yozish</a>
+  </div>
+  <div class="address" data-reveal>
+    <h3>Andijon shahri, Mustaqillik ko‘chasi, 33-B uy</h3>
+    <p>Qo‘shariq dahasi, Bobur Arena ro‘parasida</p>
+    <a class="map" href="https://maps.google.com/maps?q=40.814947330763,72.331012520725&amp;z=16"><svg aria-hidden="true" class="icon"><use href="#pin"/></svg> Xaritada ochish</a>
+  </div>
+</footer>
+<div class="shell bottom" data-reveal><a href="index.html#bosh" class="brand" aria-label="Boston School bosh sahifasi"><img src="assets/mark.svg" width="52" height="44" alt=""><span>Boston <b>School</b></span></a><a href="#bosh">Sahifa boshiga <svg aria-hidden="true" class="icon"><use href="#arrow"/></svg></a></div>
+</body>
+</html>
